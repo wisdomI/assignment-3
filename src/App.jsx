@@ -75,9 +75,9 @@ const priceRanges = [
 ];
 
 function App() {
-  const [selectedCategories, setSelectedCategories] = useState(["pets", "food", "landmarks"]);
+  const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedPriceRange, setSelectedPriceRange] = useState([]);
-  const [currentPage, setCurrentPage] = useState(2);
+  const [currentPage, setCurrentPage] = useState(1);
   const [sortBy, setSortBy] = useState("price");
   const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false);
   const [cartItems, setCartItems] = useState([
